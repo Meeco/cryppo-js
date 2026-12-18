@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.0.2 (18.12.2026)
+
+- Upgrade vitest 5.0 → 5.1, prettier 3.9 → 3.10, eslint-config-prettier 10.1 → 10.2
+- Upgrade @types/node 22.20.5 → 22.20.8 
+- Upgrade bson 7.3 → 7.4
+- Refresh lockfile: eslint 10.12 → 10.17, typescript-eslint 8.71 → 8.76, vite 8.3 → 8.4
+
 ## 4.0.1 (15.10.2026)
 
 - Upgrade vitest 4 → 5, vite 8.2 → 8.3
